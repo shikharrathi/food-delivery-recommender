@@ -11,6 +11,6 @@ A content-based restaurant recommender built with Python, Pandas, and Scikit-lea
 ## Setup
 
 
-## Usageb 
+## Usage
 ## How it works
 A user's taste profile is built by averaging the feature vectors of restaurants they like. Other restaurants are then ranked by cosine similarity to that profile, with optional filters for delivery time and price.
